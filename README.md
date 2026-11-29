@@ -23,11 +23,11 @@
 
 <h3>🏆 Hackathons & Competitions</h3>
 
-<table width="400">
+<table width="500">
   <tr>
-    <td width="110" align="center" valign="middle">
+    <td width="170" align="center" valign="middle">
       <a href="https://github.com/fynchfries/KamotGibo">
-        <img src="./Hackathon.png" width="100" alt="TUKLAS Hackathon" />
+        <img src="./IMG_1035.JPG" width="160" alt="Team Potato Devs - TUKLAS Sorsogon 2026" />
       </a>
     </td>
     <td valign="middle">

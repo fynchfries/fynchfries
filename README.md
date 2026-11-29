@@ -21,6 +21,8 @@
 
 <br clear="left" />
 
+<h3>🏆 Hackathons & Competitions</h3>
+
 <table width="400">
   <tr>
     <td width="110" align="center" valign="middle">
@@ -30,7 +32,8 @@
     </td>
     <td valign="middle">
       <strong>TUKLAS Sorsogon 2026 Hackathon</strong><br>
-      <sub>Hackathon Winner · Team KamotGibo</sub><br>
+      <sub>🥇 1st Place — Enterprise Innovation Track</sub><br>
+      <sub>Team Potato Devs</sub><br>
       <sub>Project: KamotGibo</sub>
     </td>
   </tr>

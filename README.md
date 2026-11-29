@@ -26,7 +26,7 @@
 <table width="400">
   <tr>
     <td width="110" align="center" valign="middle">
-      <img src="./IMG_1035 2.JPG" height="80" alt="Team Potato Devs" />
+      <img src="IMG_1035 2.jpg" height="80" alt="Team Potato Devs" />
     </td>
     <td valign="middle">
       <strong>TUKLAS Sorsogon 2026 Hackathon</strong><br>

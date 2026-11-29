@@ -34,7 +34,7 @@
     </td>
     <td width="50%" align="left" valign="top">
       <img
-        src="https://ghstats.dev/api/card?username=fynchfries&hide=stars,commits,prs,issues,streak,week,trend,avg,active_day,grade,repos,followers&bg=0d0d0d&text=e8e8e8&title_color=E8DCC8&icon_color=F5F0E8&border_color=E8DCC8&custom_title=Contribution%20Activity"
+        src="https://github-readme-activity-graph.vercel.app/graph?username=fynchfries&bg_color=0D0D0D&color=E8E8E8&title_color=E8DCC8&line=E8DCC8&point=F5F0E8&area=true&area_color=E8DCC8&border_color=E8DCC8&custom_title=Contribution%20Activity&radius=5&height=250&days=31&grid=false"
         width="100%"
         alt="GitHub Contribution Activity"
       />

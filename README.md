@@ -26,9 +26,7 @@
 <table width="500">
   <tr>
     <td width="170" align="center" valign="middle">
-      <a href="https://github.com/fynchfries/KamotGibo">
-        <img src="./IMG_1035.JPG" width="160" alt="Team Potato Devs - TUKLAS Sorsogon 2026" />
-      </a>
+      <img src="./IMG_1035.JPG" width="160" alt="Team Potato Devs" />
     </td>
     <td valign="middle">
       <strong>TUKLAS Sorsogon 2026 Hackathon</strong><br>

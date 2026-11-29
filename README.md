@@ -5,30 +5,28 @@
 <hr>
 <h3>🎓 Certificates</h3>
 
-<table align="left" width="400">
+<table width="100%">
   <tr>
     <td width="110" align="center" valign="middle">
-      <a href="https://cs50.harvard.edu/certificates/62564a48-58e9-43c1-be72-5352be5feedc" target="_blank" rel="noopener noreferrer">
-        <img src="./CS50x.png" width="100" alt="CS50x Certificate" />
+      <a href="https://cs50.harvard.edu/certificates/62564a48-58e9-43c1-be72-5352be5feedc">
+        <img src="./CS50x.png" width="100" height="78" alt="CS50x Certificate" />
       </a>
     </td>
-    <td valign="middle">
+    <td width="400" valign="middle">
       <strong>CS50x: Introduction to Computer Science</strong><br>
       <sub>Issued by Harvard University</sub>
     </td>
   </tr>
 </table>
 
-<br clear="left" />
-
 <h3>🏆 Hackathons & Competitions</h3>
 
-<table width="400">
+<table width="100%">
   <tr>
     <td width="110" align="center" valign="middle">
-      <img src="IMG_1035 2.jpg" height="80" alt="Team Potato Devs" />
+      <img src="./IMG_1035%202.jpg" width="100" height="78" alt="Team Potato Devs" />
     </td>
-    <td valign="middle">
+    <td width="400" valign="middle">
       <strong>TUKLAS Sorsogon 2026 Hackathon</strong><br>
       <sub>🥇 1st Place — Enterprise Innovation Track</sub><br>
       <sub>Team Potato Devs · KamotGibo</sub>

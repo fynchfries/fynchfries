@@ -23,16 +23,15 @@
 
 <h3>🏆 Hackathons & Competitions</h3>
 
-<table width="500">
+<table width="400">
   <tr>
-    <td width="170" align="center" valign="middle">
-      <img src="./IMG_1035.JPG" width="160" alt="Team Potato Devs" />
+    <td width="110" align="center" valign="middle">
+      <img src="./IMG_1035.JPG" height="80" alt="Team Potato Devs" />
     </td>
     <td valign="middle">
       <strong>TUKLAS Sorsogon 2026 Hackathon</strong><br>
       <sub>🥇 1st Place — Enterprise Innovation Track</sub><br>
-      <sub>Team Potato Devs</sub><br>
-      <sub>Project: KamotGibo</sub>
+      <sub>Team Potato Devs · KamotGibo</sub>
     </td>
   </tr>
 </table>

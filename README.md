@@ -20,12 +20,13 @@
 </table>
 
 <br clear="left" />
+
 <h3>🏆 Hackathons & Competitions</h3>
 
 <table width="400">
   <tr>
     <td width="110" align="center" valign="middle">
-      <img src="./IMG_1035%202.jpg" width="100" height="78" alt="Team Potato Devs" />
+      <img src="./IMG_1035 2.JPG" height="80" alt="Team Potato Devs" />
     </td>
     <td valign="middle">
       <strong>TUKLAS Sorsogon 2026 Hackathon</strong><br>

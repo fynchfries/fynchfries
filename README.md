@@ -21,6 +21,21 @@
 
 <br clear="left" />
 
+<table width="400">
+  <tr>
+    <td width="110" align="center" valign="middle">
+      <a href="https://github.com/fynchfries/KamotGibo">
+        <img src="./Hackathon.png" width="100" alt="TUKLAS Hackathon" />
+      </a>
+    </td>
+    <td valign="middle">
+      <strong>TUKLAS Sorsogon 2026 Hackathon</strong><br>
+      <sub>Hackathon Winner · Team KamotGibo</sub><br>
+      <sub>Project: KamotGibo</sub>
+    </td>
+  </tr>
+</table>
+
 ## 📊 GitHub Stats:
 
 <div align="center">
